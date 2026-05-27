@@ -7,8 +7,8 @@ from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
 
 # Cambia estos dos valores para personalizar el dashboard.
-NOMBRE_AUTOR = "Nombre del autor"
-LINKEDIN_AUTOR = "https://www.linkedin.com/in/tu-perfil/"
+NOMBRE_AUTOR = "Sergio Diaz"
+LINKEDIN_AUTOR = "https://www.linkedin.com/in/sergio-diaz-paredes/"
 
 DATA_PATH = Path(__file__).with_name("ventas_dashboard.csv")
 
